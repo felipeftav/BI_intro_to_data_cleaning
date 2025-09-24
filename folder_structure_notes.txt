@@ -1,0 +1,13 @@
+### Project Folder Structure
+
+- **data/**: The central location for all data. Keep raw and processed data separate.
+
+  - **raw/**: Contains the original, **immutable** datasets.
+
+  - **processed/**: Stores cleaned, transformed, or aggregated data ready for analysis.
+
+- **notebooks/**: For Jupyter notebooks (.ipynb) used for exploratory data analysis, visualization, and rapid prototyping.
+
+- **src/**: For reusable Python scripts (.py) and functions. Refactor code from notebooks into this folder to make it modular and maintainable.
+
+- **reports/**: For final outputs, including figures, charts, and written reports.
